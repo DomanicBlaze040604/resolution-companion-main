@@ -29,11 +29,13 @@ export function Navbar() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2">
-            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10">
-              <Leaf className="h-5 w-5 text-primary" />
-            </div>
-            <span className="text-xl font-bold text-foreground">WellnessNY</span>
+          <Link to="/" className="flex items-center gap-2 group">
+            <img 
+              src="/favicon.svg" 
+              alt="HealthyYear Logo" 
+              className="h-10 w-10 transition-transform group-hover:scale-110"
+            />
+            <span className="text-xl font-bold text-foreground">HealthyYear</span>
           </Link>
 
           {/* Desktop Navigation */}

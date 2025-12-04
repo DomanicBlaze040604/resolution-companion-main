@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#F5F1E8"/>
+  
+  <!-- Circle -->
+  <circle cx="256" cy="256" r="180" fill="none" stroke="#2D5F4F" stroke-width="32"/>
+  
+  <!-- Leaf -->
+  <path d="M 180 200 Q 150 240 165 310 Q 172 340 195 325 Q 210 315 203 280 Q 195 235 180 200 Z" fill="#9DC88D" stroke="#2D5F4F" stroke-width="6"/>
+  
+  <!-- Fork -->
+  <path d="M 310 180 L 310 340 M 295 180 L 295 210 M 325 180 L 325 210 M 340 180 L 340 210" stroke="#2D5F4F" stroke-width="16" stroke-linecap="round"/>
+</svg>

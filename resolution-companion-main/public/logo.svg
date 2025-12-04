@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="#F5F1E8"/>
+  
+  <!-- Circle -->
+  <circle cx="512" cy="410" r="230" fill="none" stroke="#2D5F4F" stroke-width="40"/>
+  
+  <!-- Leaf -->
+  <path d="M 380 320 Q 340 380 360 480 Q 370 520 400 500 Q 420 485 410 440 Q 400 380 380 320 Z" fill="#9DC88D" stroke="#2D5F4F" stroke-width="8"/>
+  
+  <!-- Fork -->
+  <path d="M 580 280 L 580 520 M 560 280 L 560 320 M 600 280 L 600 320 M 620 280 L 620 320" stroke="#2D5F4F" stroke-width="20" stroke-linecap="round"/>
+  
+  <!-- Text -->
+  <text x="512" y="780" font-family="Arial, sans-serif" font-size="120" font-weight="bold" fill="#3A4A47" text-anchor="middle">HealthyYear</text>
+</svg>

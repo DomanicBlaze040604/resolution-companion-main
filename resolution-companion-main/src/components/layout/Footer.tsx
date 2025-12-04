@@ -8,15 +8,16 @@ export function Footer() {
         <div className="grid gap-8 md:grid-cols-3">
           {/* Brand */}
           <div className="space-y-4">
-            <Link to="/" className="flex items-center gap-2">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10">
-                <Leaf className="h-5 w-5 text-primary" />
-              </div>
-              <span className="text-xl font-bold text-foreground">WellnessNY</span>
+            <Link to="/" className="flex items-center gap-2 group">
+              <img 
+                src="/favicon.svg" 
+                alt="HealthyYear Logo" 
+                className="h-10 w-10 transition-transform group-hover:scale-110"
+              />
+              <span className="text-xl font-bold text-foreground">HealthyYear</span>
             </Link>
             <p className="text-sm text-muted-foreground">
-              Your partner in achieving health and wellness goals for the New Year.
-              Start your journey to a healthier you today.
+              Your wellness companion for a healthier year. Transform your health journey with personalized nutrition guidance, expert consultations, and comprehensive wellness tracking.
             </p>
           </div>
 
@@ -66,14 +67,14 @@ export function Footer() {
               </a>
             </div>
             <p className="text-sm text-muted-foreground">
-              contact@wellnessny.com
+              support@healthyear.app
             </p>
           </div>
         </div>
 
         <div className="mt-8 border-t border-border pt-8 text-center">
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} WellnessNY. All rights reserved.
+            © {new Date().getFullYear()} HealthyYear. All rights reserved. Made with ❤️ for a healthier world.
           </p>
         </div>
       </div>
